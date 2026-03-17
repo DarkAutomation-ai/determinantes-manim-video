@@ -1,0 +1,55 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+*.venv
+Tex/
+texts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Manim - Arquivos gerados
+media/videos/
+media/images/
+media/partial_movie_files/
+*.mp4
+*.png
+*.jpg
+*.gif
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sistema
+.env
+.env.local
+*.log
+
+# Arquivos LaTeX temporários (Manim)
+media/Tex/*.out
+media/Tex/*.auxlock
